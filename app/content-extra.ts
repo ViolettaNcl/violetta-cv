@@ -188,23 +188,27 @@ export const cases: Record<string, CaseStudy> = {
   },
   FleetManagement: {
     task: cap(
-      "A desktop tool for a transport company to manage vehicles, drivers and routes, with different rights for admins, drivers and regular users.",
-      "Desktop-инструмент для транспортной компании: учёт машин, водителей и рейсов с разными правами для админа, водителя и пользователя.",
-      "Desktop εργαλείο για εταιρεία μεταφορών: οχήματα, οδηγοί και διαδρομές με διαφορετικά δικαιώματα.",
+      "Evolve a legacy desktop fleet application into a modular web workspace for fleet operations, resource planning and reproducible algorithm and ML experiments.",
+      "Развить исходное desktop-приложение до модульного веб-пространства для управления автопарком, планирования ресурсов и воспроизводимых экспериментов с алгоритмами и ML.",
+      "Εξέλιξη μιας desktop εφαρμογής σε αρθρωτό web περιβάλλον για διαχείριση στόλου, προγραμματισμό πόρων και αναπαραγώγιμα πειράματα αλγορίθμων και ML.",
     ),
     solution: [
-      cap("WPF/XAML app on .NET with SQL Server and Entity Framework 6.", "Приложение на WPF/XAML (.NET) с SQL Server и Entity Framework 6.", "Εφαρμογή WPF/XAML σε .NET με SQL Server και EF6."),
-      cap("Role-based screens, filtering, mileage and maintenance tracking.", "Экраны по ролям, фильтрация, учёт пробега и обслуживания.", "Οθόνες ανά ρόλο, φίλτρα, χιλιόμετρα και συντήρηση."),
-      cap("Full documentation: specification, class, use-case, sequence and state diagrams.", "Полная документация: ТЗ, диаграммы классов, вариантов использования, последовательностей и состояний.", "Πλήρης τεκμηρίωση: προδιαγραφές και διαγράμματα UML."),
+      cap("Blazor WebAssembly PWA with 26 modules, offline browser storage, light/dark themes and English/Russian UI.", "Blazor WebAssembly PWA: 26 модулей, локальное хранение данных, светлая и тёмная темы, интерфейс EN/RU.", "Blazor WebAssembly PWA με 26 ενότητες, τοπική αποθήκευση, φωτεινό/σκούρο θέμα και διεπαφή EN/RU."),
+      cap("Independent ASP.NET Core API with EF Core, SQLite/SQL Server, role-based access, audit and SignalR notifications.", "Независимый ASP.NET Core API: EF Core, SQLite/SQL Server, разграничение прав, аудит и уведомления SignalR.", "Ανεξάρτητο ASP.NET Core API με EF Core, SQLite/SQL Server, ρόλους, έλεγχο ενεργειών και ειδοποιήσεις SignalR."),
+      cap("Nearest-neighbor, 2-opt and exact Held–Karp for small Euclidean tours; batch dispatch and resource planning.", "Nearest neighbor, 2-opt и точный Held–Karp для небольших евклидовых маршрутов; пакетная диспетчеризация и планирование ресурсов.", "Nearest neighbor, 2-opt και ακριβής Held–Karp για μικρές ευκλείδειες διαδρομές· ομαδική ανάθεση και προγραμματισμός πόρων."),
+      cap("Synthetic maintenance/ETA ML experiments, demand forecasts, drift monitoring, local model registry and digital twin simulations.", "ML-эксперименты ТО/ETA на синтетических данных, прогноз спроса, мониторинг дрейфа, локальный реестр моделей и симуляции цифрового двойника.", "Συνθετικά πειράματα ML συντήρησης/ETA, προβλέψεις ζήτησης, παρακολούθηση drift, τοπικό μητρώο μοντέλων και προσομοιώσεις ψηφιακού διδύμου."),
     ],
     result: cap(
-      "A layered, tested desktop application (MSTest) with a database script and developer docs.",
-      "Слоистое desktop-приложение с тестами (MSTest), скриптом БД и документацией разработчика.",
-      "Πολυεπίπεδη desktop εφαρμογή με tests (MSTest), script βάσης και τεκμηρίωση.",
+      "V6.3 Enterprise portfolio preview with a public, account-free demo, bilingual engineering documentation, real CI screenshots and measured synthetic ML results. The connected API and model trainer are separate local tools; the demo is not a production fleet SaaS.",
+      "V6.3 Enterprise: публичное демо без регистрации, двуязычная инженерная документация, реальные скриншоты CI и измеренные результаты синтетических ML-экспериментов. API и обучение моделей запускаются отдельно локально; демо не является промышленным SaaS.",
+      "V6.3 Enterprise: δημόσιο demo χωρίς λογαριασμό, δίγλωσση τεκμηρίωση, πραγματικά στιγμιότυπα CI και μετρήσεις συνθετικών πειραμάτων ML. Το API και η εκπαίδευση μοντέλων εκτελούνται χωριστά τοπικά· το demo δεν είναι παραγωγικό SaaS.",
     ),
     shots: [
-      { src: "/img/cases/fleet-1.webp", w: 1234, h: 1046, caption: cap("Class diagram", "Диаграмма классов", "Διάγραμμα κλάσεων") },
-      { src: "/img/cases/fleet-2.webp", w: 658, h: 1171, caption: cap("Use cases", "Варианты использования", "Περιπτώσεις χρήσης") },
+      { src: "/img/cases/fleet-1.webp", w: 1440, h: 900, caption: cap("Vehicle register — model cards", "Реестр транспорта — карточки моделей", "Μητρώο οχημάτων — κάρτες μοντέλων") },
+      { src: "/img/cases/fleet-2.webp", w: 1440, h: 900, caption: cap("Route optimization", "Оптимизация маршрута", "Βελτιστοποίηση διαδρομής") },
+      { src: "/img/cases/fleet-3.webp", w: 1440, h: 900, caption: cap("Digital twin simulation", "Симуляция цифрового двойника", "Προσομοίωση ψηφιακού διδύμου") },
+      { src: "/img/cases/fleet-4.webp", w: 1440, h: 900, caption: cap("Machine learning lab", "Лаборатория машинного обучения", "Εργαστήριο μηχανικής μάθησης") },
+      { src: "/img/cases/fleet-5.webp", w: 320, h: 844, phone: true, caption: cap("Mobile overview", "Мобильный обзор", "Επισκόπηση σε κινητό") },
     ],
   },
 };

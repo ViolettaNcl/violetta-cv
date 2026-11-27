@@ -240,16 +240,18 @@ export const projects: Project[] = [
   {
     title: "FleetManagement",
     image: "/img/work-fleet.webp",
-    kicker: { en: "Desktop · .NET", ru: "Desktop · .NET", el: "Desktop · .NET" },
+    badge: "/img/fleet-badge.webp",
+    kicker: { en: "V6.3 Enterprise · Full-stack · PWA · ML", ru: "V6.3 Enterprise · Full-stack · PWA · ML", el: "V6.3 Enterprise · Full-stack · PWA · ML" },
     summary: {
-      en: "CarNinja — a role-based desktop app for managing a vehicle fleet, drivers and routes, with specs, UML and tests.",
-      ru: "CarNinja — desktop-приложение с ролями для автопарка, водителей и маршрутов: ТЗ, UML, тесты.",
-      el: "CarNinja — desktop εφαρμογή με ρόλους για στόλο οχημάτων, οδηγούς και διαδρομές, με UML και tests.",
+      en: "Fleet operations across 26 modules: dispatch, route optimization, synthetic maintenance and ETA predictions, digital twin simulation and analytics.",
+      ru: "26 модулей управления автопарком: диспетчеризация, оптимизация маршрутов, ML-прогнозы ТО и ETA на синтетических данных, цифровой двойник и аналитика.",
+      el: "26 ενότητες διαχείρισης στόλου: προγραμματισμός δρομολογίων, βελτιστοποίηση διαδρομών, προβλέψεις συντήρησης και ETA σε συνθετικά δεδομένα, ψηφιακό δίδυμο και αναλύσεις.",
     },
-    proof: { en: "Layered architecture · MSTest", ru: "Слоистая архитектура · MSTest", el: "Πολυεπίπεδη αρχιτεκτονική · MSTest" },
-    stack: ["C#", "WPF", "XAML", "EF6", "SQL Server"],
+    proof: { en: "26 modules · verified public demo", ru: "26 модулей · проверенное публичное демо", el: "26 ενότητες · επαληθευμένο δημόσιο demo" },
+    stack: ["C#", ".NET 10", "Blazor WASM", "ASP.NET Core", "EF Core", "ML.NET"],
+    live: "https://violettancl.github.io/FleetManagement/app/",
     repo: "https://github.com/ViolettaNcl/FleetManagement",
-    accent: "#7dffb0",
+    accent: "#a78bfa",
   },
 ];
 
