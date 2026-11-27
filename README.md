@@ -10,7 +10,7 @@
 ![React](https://img.shields.io/badge/React-19-087ea4?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square)
 
-[Live portfolio](https://violetta-cv.vercel.app) · [Render mirror](https://violetta-cv.onrender.com) · [Developer guide](docs/README.md) · [GitHub profile](https://github.com/ViolettaNcl)
+[Live portfolio](https://violetta-cv.onrender.com/) · [Render mirror](https://violetta-cv.onrender.com) · [Developer guide](docs/README.md) · [GitHub profile](https://github.com/ViolettaNcl)
 
 </div>
 
