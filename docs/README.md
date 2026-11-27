@@ -30,21 +30,21 @@
 
 ## FleetManagement media provenance
 
-The case uses actual individual browser CI captures from the verified FleetManagement V6.3 release revision [f2cea2b](https://github.com/ViolettaNcl/FleetManagement/commit/f2cea2bfe5334fed0e056feb142e56db8fc470c0). The screenshots are viewport crops of synthetic-data scenarios. The original logo is the approved transparent brand master.
+The case includes actual individual browser CI captures from the verified FleetManagement V6.3 release revision [f2cea2b](https://github.com/ViolettaNcl/FleetManagement/commit/f2cea2bfe5334fed0e056feb142e56db8fc470c0). The real screenshots are viewport crops of synthetic-data scenarios. The two dark lab design previews are AI-generated illustrations, not browser screenshots or measurement evidence. The original logo is the approved transparent brand master.
 
 | Portfolio asset | Source asset | Dimensions |
 | --- | --- | --- |
 | `work-fleet.webp` | `dashboard-dark-viewport.webp` | 1440 × 900 |
 | `cases/fleet-1.webp` | `vehicles-cards-viewport.webp` | 1440 × 900 |
-| `cases/fleet-2.webp` | `route-optimization-viewport.webp` | 1440 × 900 |
+| `cases/fleet-2.webp` | `optimization-dark-concept.webp` (design preview) | 1586 × 992 |
 | `cases/fleet-3.webp` | `digital-twin-viewport.webp` | 1440 × 900 |
-| `cases/fleet-4.webp` | `machine-learning-viewport.webp` | 1440 × 900 |
+| `cases/fleet-4.webp` | `machine-learning-dark-concept.webp` (design preview) | 1586 × 992 |
 | `cases/fleet-5.webp` | `mobile-dashboard-viewport.webp` | 320 × 844 |
 | `fleet-badge.webp` | `fleet-logo-master.webp` | 512 × 512 |
 
 [Source screenshot manifest](https://github.com/ViolettaNcl/FleetManagement/blob/master/docs/visuals/screenshots-manifest.json) · [Original CI run](https://github.com/ViolettaNcl/FleetManagement/actions/runs/46058985349) · [Live demo](https://violettancl.github.io/FleetManagement/app/)
 
-The copied image blobs retain their original Git hashes. The public demo does not connect to the local fleet API or serve trained ML models.
+The copied image blobs retain their original Git hashes. [Dark design preview provenance](https://github.com/ViolettaNcl/FleetManagement/tree/master/docs/assets/design-previews). The original lab browser captures remain in the FleetManagement evidence gallery. The public demo does not connect to the local fleet API or serve trained ML models.
 
 ## Deployment and configuration
 

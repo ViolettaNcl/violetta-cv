@@ -205,9 +205,9 @@ export const cases: Record<string, CaseStudy> = {
     ),
     shots: [
       { src: "/img/cases/fleet-1.webp", w: 1440, h: 900, caption: cap("Vehicle register — model cards", "Реестр транспорта — карточки моделей", "Μητρώο οχημάτων — κάρτες μοντέλων") },
-      { src: "/img/cases/fleet-2.webp", w: 1440, h: 900, caption: cap("Route optimization", "Оптимизация маршрута", "Βελτιστοποίηση διαδρομής") },
+      { src: "/img/cases/fleet-2.webp", w: 1586, h: 992, caption: cap("Route optimization — dark design preview", "Оптимизация маршрутов — дизайн-превью", "Βελτιστοποίηση διαδρομής — σχεδιαστική απεικόνιση") },
       { src: "/img/cases/fleet-3.webp", w: 1440, h: 900, caption: cap("Digital twin simulation", "Симуляция цифрового двойника", "Προσομοίωση ψηφιακού διδύμου") },
-      { src: "/img/cases/fleet-4.webp", w: 1440, h: 900, caption: cap("Machine learning lab", "Лаборатория машинного обучения", "Εργαστήριο μηχανικής μάθησης") },
+      { src: "/img/cases/fleet-4.webp", w: 1586, h: 992, caption: cap("Machine learning lab — dark design preview", "Лаборатория машинного обучения — дизайн-превью", "Εργαστήριο μηχανικής μάθησης — σχεδιαστική απεικόνιση") },
       { src: "/img/cases/fleet-5.webp", w: 320, h: 844, phone: true, caption: cap("Mobile overview", "Мобильный обзор", "Επισκόπηση σε κινητό") },
     ],
   },
