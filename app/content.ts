@@ -14,8 +14,8 @@ export const pdf: Record<Language, { href: string; file: string }> = {
 
 export const stats: { value: number; suffix: string; label: L }[] = [
   { value: 20, suffix: "+", label: { en: "months of commercial work", ru: "месяцев коммерческих проектов", el: "μήνες εμπορικών έργων" } },
-  { value: 6, suffix: "", label: { en: "kinds of products I build", ru: "видов продуктов, которые делаю", el: "είδη προϊόντων που φτιάχνω" } },
-  { value: 132, suffix: "", label: { en: "automated tests in one project", ru: "автотеста в одном проекте", el: "αυτόματα tests σε ένα έργο" } },
+  { value: 18, suffix: "", label: { en: "software projects built or contributed to", ru: "проектов, в которых я участвовала", el: "έργα λογισμικού με δική μου συμμετοχή" } },
+  { value: 1448, suffix: "", label: { en: "automated tests passed in Luminol Academy CI", ru: "автотестов прошли в CI Luminol Academy", el: "επιτυχημένα αυτοματοποιημένα τεστ στο CI του Luminol Academy" } },
   { value: 4, suffix: "", label: { en: "languages · 2 native", ru: "языка · 2 родных", el: "γλώσσες · 2 μητρικές" } },
 ];
 
@@ -224,6 +224,21 @@ export const projects: Project[] = [
     accent: "#a78bfa",
   },
   {
+    title: "Luminol Academy",
+    image: "/img/work-luminol.webp",
+    kicker: { en: "Commercial · Psychology education", ru: "Коммерческий · Школа психологии", el: "Εμπορικό · Εκπαίδευση στην ψυχολογία" },
+    summary: {
+      en: "A multilingual website for a psychology school and training academy in Blida, with a programme catalogue, consultation information and a psychology resource library.",
+      ru: "Многоязычный сайт школы психологии и профессионального обучения в Блиде: каталог программ, информация о консультациях и библиотека материалов по психологии.",
+      el: "Πολύγλωσσος ιστότοπος για σχολή ψυχολογίας και επαγγελματικής κατάρτισης στη Μπλίντα, με κατάλογο προγραμμάτων, πληροφορίες για συνεδρίες και βιβλιοθήκη ψυχολογίας.",
+    },
+    proof: { en: "English, French and Arabic · RTL", ru: "Английский, французский и арабский · RTL", el: "Αγγλικά, γαλλικά και αραβικά · RTL" },
+    stack: ["Next.js", "React", "TypeScript", "Localization"],
+    live: LUMINOL_URL,
+    liveLabel: { en: "Visit website", ru: "Открыть сайт", el: "Επίσκεψη στον ιστότοπο" },
+    accent: "#d3b479",
+  },
+  {
     title: "Bloom",
     image: "/img/work-bloom.webp",
     badge: "/img/bloom-badge.webp",
@@ -271,8 +286,6 @@ export const copy = {
     status: "Open to fully remote roles and paid internships",
     eligibility: "Eligible to work in the EU without sponsorship",
     viewProjects: "View projects",
-    website: "Visit website",
-    luminol: "Commercial education website · English, French and Arabic",
     nav: { home: "Home", services: "Services", work: "Work", process: "Process", about: "About", playground: "Terminal", contact: "Contact" },
     start: "Start a project",
     download: "Download CV",
@@ -309,8 +322,6 @@ export const copy = {
     status: "Открыта к удалённой работе и оплачиваемым стажировкам",
     eligibility: "Право на работу в ЕС без визового спонсорства",
     viewProjects: "Смотреть проекты",
-    website: "Открыть сайт",
-    luminol: "Коммерческий сайт академии · английский, французский и арабский",
     nav: { home: "Главная", services: "Услуги", work: "Работы", process: "Процесс", about: "Обо мне", playground: "Терминал", contact: "Контакты" },
     start: "Начать проект",
     download: "Скачать CV",
@@ -347,8 +358,6 @@ export const copy = {
     status: "Διαθέσιμη για πλήρως εξ αποστάσεως θέσεις και αμειβόμενη πρακτική",
     eligibility: "Δικαίωμα εργασίας στην ΕΕ χωρίς χορηγία βίζας",
     viewProjects: "Προβολή έργων",
-    website: "Επίσκεψη στον ιστότοπο",
-    luminol: "Εμπορικός εκπαιδευτικός ιστότοπος · αγγλικά, γαλλικά και αραβικά",
     nav: { home: "Αρχική", services: "Υπηρεσίες", work: "Έργα", process: "Διαδικασία", about: "Σχετικά", playground: "Terminal", contact: "Επαφή" },
     start: "Ξεκινήστε ένα έργο",
     download: "Λήψη CV",

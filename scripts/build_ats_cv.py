@@ -71,8 +71,9 @@ def main():
         "and investigated issues after release.", "bullet")
     add(f'DentalClinic: {link("https://dental-clinic-vjux.onrender.com/", "Live application")} | '
         f'{link(GITHUB + "/DentalClinic", "GitHub repository")}')
-    add(f'Luminol Academy: contribute to a commercial education website in English, French and Arabic. '
-        f'{link("https://luminol-academy-web.vercel.app/en", "Public website")}', "bullet")
+    add("Luminol Academy: contribute to a commercial website for a psychology school in Blida using Next.js, "
+        "React and TypeScript. Work includes programme and resource pages and multilingual layouts in English, "
+        f'French and Arabic (RTL). {link("https://luminol-academy-web.vercel.app/en", "Public website")}', "bullet")
 
     add("Technical Support / Integration Support Specialist | AppXite | Dec 2025 - Oct 2026", "role")
     add("Supported B2B SaaS users in English and Russian through tickets, chat and email using Jira and Zendesk.", "bullet")

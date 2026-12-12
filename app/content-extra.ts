@@ -109,6 +109,40 @@ export type CaseStudy = { task: L; solution: L[]; result: L; shots: CaseShot[] }
 const cap = (en: string, ru: string, el: string): L => ({ en, ru, el });
 
 export const cases: Record<string, CaseStudy> = {
+  "Luminol Academy": {
+    task: cap(
+      "Give prospective learners and clients a clear way to explore psychology courses, consultations and practical resources before contacting the academy.",
+      "Помочь будущим слушателям и клиентам изучить программы по психологии, узнать о консультациях и найти полезные материалы до обращения в академию.",
+      "Να μπορούν οι υποψήφιοι εκπαιδευόμενοι και πελάτες να εξερευνήσουν προγράμματα ψυχολογίας, συνεδρίες και πρακτικούς πόρους πριν επικοινωνήσουν με την ακαδημία.",
+    ),
+    solution: [
+      cap(
+        "I contribute to the public Next.js site, including page layouts and content updates for programmes, the psychology school and the resource library.",
+        "Я участвую в разработке публичного сайта на Next.js: работаю над оформлением страниц и обновлением материалов в каталоге программ, разделе школы психологии и библиотеке.",
+        "Συμβάλλω στον δημόσιο ιστότοπο Next.js, στη διάταξη των σελίδων και στην ενημέρωση περιεχομένου για τα προγράμματα, τη σχολή ψυχολογίας και τη βιβλιοθήκη.",
+      ),
+      cap(
+        "The site serves English, French and Arabic readers, including right-to-left layouts for Arabic.",
+        "Сайт доступен на английском, французском и арабском. Арабская версия использует вёрстку справа налево.",
+        "Ο ιστότοπος είναι διαθέσιμος στα αγγλικά, γαλλικά και αραβικά, με διάταξη από δεξιά προς τα αριστερά στα αραβικά.",
+      ),
+      cap(
+        "Programme pages and consultation information give visitors a direct route to contact the academy.",
+        "Со страниц программ и консультаций посетители могут перейти к обращению в академию.",
+        "Οι σελίδες προγραμμάτων και συνεδριών οδηγούν τους επισκέπτες στα στοιχεία επικοινωνίας της ακαδημίας.",
+      ),
+    ],
+    result: cap(
+      "The academy has a live multilingual site where visitors can explore its psychology school, browse programmes and find consultation options. In a verified project CI run, 1,269 Vitest and 179 Playwright tests passed.",
+      "На действующем сайте можно познакомиться со школой психологии, посмотреть программы и узнать о консультациях. В проверенном прогоне CI прошли 1 269 тестов Vitest и 179 тестов Playwright.",
+      "Στον ενεργό ιστότοπο οι επισκέπτες μπορούν να γνωρίσουν τη σχολή ψυχολογίας, να δουν προγράμματα και να ενημερωθούν για συνεδρίες. Σε επαληθευμένη εκτέλεση CI πέρασαν 1.269 τεστ Vitest και 179 τεστ Playwright.",
+    ),
+    shots: [
+      { src: "/img/work-luminol.webp", w: 1600, h: 900, caption: cap("Public homepage · English", "Главная страница · английский", "Αρχική σελίδα · αγγλικά") },
+      { src: "/img/cases/luminol-psychology.webp", w: 1600, h: 900, caption: cap("School of Psychology", "Школа психологии", "Σχολή Ψυχολογίας") },
+      { src: "/img/cases/luminol-ar.webp", w: 1600, h: 900, caption: cap("Public homepage · Arabic RTL", "Главная страница · арабский RTL", "Αρχική σελίδα · αραβικά RTL") },
+    ],
+  },
   DentalClinic: {
     task: cap(
       "The clinic needed a modern website, online booking, personal accounts for patients and one place to manage everything.",

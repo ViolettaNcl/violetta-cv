@@ -16,7 +16,7 @@ import { STAGE_EVENT, type Stage } from "./ParticleField";
 import { termCopy } from "./interactive";
 import { CountUp, Magnetic, TiltCard } from "./ui";
 import {
-  copy, EMAIL, GITHUB, jobs, LUMINOL_URL, marquee, pdf, processSteps, projects, services, skills, stats, TELEGRAM, type Language, type Project,
+  copy, EMAIL, GITHUB, jobs, marquee, pdf, processSteps, projects, services, skills, stats, TELEGRAM, type Language, type Project,
 } from "./content";
 
 const ParticleField = dynamic(() => import("./ParticleField"), { ssr: false });
@@ -273,15 +273,6 @@ export default function Home() {
                 </TiltCard>
               </div>
             ))}
-          </div>
-          <div className="projectReference" data-reveal>
-            <div>
-              <h3>Luminol Academy</h3>
-              <p>{t.luminol}</p>
-            </div>
-            <a className="btn ghost" href={LUMINOL_URL} target="_blank" rel="noreferrer">
-              <ExternalLink size={16} />{t.website}
-            </a>
           </div>
         </section>
 
