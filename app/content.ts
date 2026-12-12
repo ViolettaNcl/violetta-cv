@@ -8,8 +8,8 @@ export const TELEGRAM = "https://t.me/Violet111";
 
 export const pdf: Record<Language, { href: string; file: string }> = {
   en: { href: "/Violetta_Nicolaou_CV_EN_ATS.pdf", file: "Violetta_Nicolaou_CV_EN.pdf" },
-  ru: { href: "/Violetta_Nicolaou_CV_RU_v3.pdf", file: "Violetta_Nicolaou_CV_RU.pdf" },
-  el: { href: "/Violetta_Nicolaou_CV_EN_ATS.pdf", file: "Violetta_Nicolaou_CV_EN.pdf" },
+  ru: { href: "/Violetta_Nicolaou_CV_RU_ATS.pdf", file: "Violetta_Nicolaou_CV_RU.pdf" },
+  el: { href: "/Violetta_Nicolaou_CV_EL_ATS.pdf", file: "Violetta_Nicolaou_CV_EL.pdf" },
 };
 
 export const stats: { value: number; suffix: string; label: L }[] = [
