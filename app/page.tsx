@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import Image from "next/image";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import {
-  ArrowDown, ArrowRight, Check, Code2, Copy, Download, ExternalLink, GraduationCap, Languages, MapPin, Maximize2,
+  ArrowDown, ArrowRight, Check, Code2, Copy, Download, ExternalLink, GraduationCap, Languages, Maximize2,
   MessageCircle, Moon, Plus, Quote, Send, Sparkles, Sun, Volume2, VolumeX,
 } from "lucide-react";
 import CaseModal from "./CaseModal";
@@ -14,9 +14,9 @@ import ContactForm from "./ContactForm";
 import Terminal from "./Terminal";
 import { STAGE_EVENT, type Stage } from "./ParticleField";
 import { termCopy } from "./interactive";
-import { CountUp, Magnetic, TiltCard, Typewriter } from "./ui";
+import { CountUp, Magnetic, TiltCard } from "./ui";
 import {
-  copy, EMAIL, GITHUB, jobs, marquee, pdf, processSteps, projects, services, skills, stats, TELEGRAM, type Language, type Project,
+  copy, EMAIL, GITHUB, jobs, LUMINOL_URL, marquee, pdf, processSteps, projects, services, skills, stats, TELEGRAM, type Language, type Project,
 } from "./content";
 
 const ParticleField = dynamic(() => import("./ParticleField"), { ssr: false });
@@ -181,16 +181,16 @@ export default function Home() {
                   </span>
                 ))}
               </h1>
-              <p className="heroRole"><span className="slash">/</span> <Typewriter key={lang} words={t.roles} /></p>
-              <p className="heroSummary">{t.summary}</p>
+              <p className="heroRole"><span className="slash">/</span> {t.role}</p>
+              <p className="heroSummary">C# · ASP.NET Core · React · SQL</p>
               <div className="heroCtas">
-                <button className="btn primary" onClick={() => go("contact")}><Sparkles size={17} />{t.start}<ArrowRight size={17} /></button>
-                <Magnetic className="btn ghost" href={pdf[lang].href} download={pdf[lang].file}><Download size={17} />{t.download}</Magnetic>
+                <Magnetic className="btn primary" href={pdf[lang].href} download={pdf[lang].file}><Download size={17} />{t.download}</Magnetic>
+                <a className="btn ghost" href="#work">{t.viewProjects}<ArrowRight size={17} /></a>
               </div>
               <div className="heroMeta">
                 <a href={GITHUB} target="_blank" rel="noreferrer"><Code2 size={15} />github.com/ViolettaNcl</a>
                 <a href={TELEGRAM} target="_blank" rel="noreferrer"><Send size={15} />@Violet111</a>
-                <span><MapPin size={15} />{t.location}</span>
+                <span><Check size={15} />{t.eligibility}</span>
               </div>
             </div>
 
@@ -201,7 +201,6 @@ export default function Home() {
                 <span className="orbit o1" aria-hidden="true">C#</span>
                 <span className="orbit o2" aria-hidden="true">Kotlin</span>
                 <span className="orbit o3" aria-hidden="true">React</span>
-                <span className="avatarBadge"><i />{t.status.split("·")[0].trim()}</span>
               </div>
             </div>
           </div>
@@ -274,6 +273,15 @@ export default function Home() {
                 </TiltCard>
               </div>
             ))}
+          </div>
+          <div className="projectReference" data-reveal>
+            <div>
+              <h3>Luminol Academy</h3>
+              <p>{t.luminol}</p>
+            </div>
+            <a className="btn ghost" href={LUMINOL_URL} target="_blank" rel="noreferrer">
+              <ExternalLink size={16} />{t.website}
+            </a>
           </div>
         </section>
 

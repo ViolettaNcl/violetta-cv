@@ -3,12 +3,13 @@ type L = Record<Language, string>;
 
 export const EMAIL = "violettanicolaou@gmail.com";
 export const GITHUB = "https://github.com/ViolettaNcl";
+export const LUMINOL_URL = "https://luminol-academy-web.vercel.app/en";
 export const TELEGRAM = "https://t.me/Violet111";
 
 export const pdf: Record<Language, { href: string; file: string }> = {
-  en: { href: "/Violetta_Nicolaou_CV_EN_v3.pdf", file: "Violetta_Nicolaou_CV_EN.pdf" },
+  en: { href: "/Violetta_Nicolaou_CV_EN_ATS.pdf", file: "Violetta_Nicolaou_CV_EN.pdf" },
   ru: { href: "/Violetta_Nicolaou_CV_RU_v3.pdf", file: "Violetta_Nicolaou_CV_RU.pdf" },
-  el: { href: "/Violetta_Nicolaou_CV_EN_v3.pdf", file: "Violetta_Nicolaou_CV_EN.pdf" },
+  el: { href: "/Violetta_Nicolaou_CV_EN_ATS.pdf", file: "Violetta_Nicolaou_CV_EN.pdf" },
 };
 
 export const stats: { value: number; suffix: string; label: L }[] = [
@@ -207,6 +208,22 @@ export const projects: Project[] = [
     accent: "#7c5cff",
   },
   {
+    title: "FleetManagement",
+    image: "/img/work-fleet.webp",
+    badge: "/img/fleet-badge.webp",
+    kicker: { en: "V6.3 Enterprise · Full-stack · PWA · ML", ru: "V6.3 Enterprise · Full-stack · PWA · ML", el: "V6.3 Enterprise · Full-stack · PWA · ML" },
+    summary: {
+      en: "Fleet operations across 26 modules: dispatch, route optimization, synthetic maintenance and ETA predictions, digital twin simulation and analytics.",
+      ru: "26 модулей управления автопарком: диспетчеризация, оптимизация маршрутов, ML-прогнозы ТО и ETA на синтетических данных, цифровой двойник и аналитика.",
+      el: "26 ενότητες διαχείρισης στόλου: προγραμματισμός δρομολογίων, βελτιστοποίηση διαδρομών, προβλέψεις συντήρησης και ETA σε συνθετικά δεδομένα, ψηφιακό δίδυμο και αναλύσεις.",
+    },
+    proof: { en: "26 modules · verified public demo", ru: "26 модулей · проверенное публичное демо", el: "26 ενότητες · επαληθευμένο δημόσιο demo" },
+    stack: ["C#", ".NET 10", "Blazor WASM", "ASP.NET Core", "EF Core", "ML.NET"],
+    live: "https://violettancl.github.io/FleetManagement/app/",
+    repo: "https://github.com/ViolettaNcl/FleetManagement",
+    accent: "#a78bfa",
+  },
+  {
     title: "Bloom",
     image: "/img/work-bloom.webp",
     badge: "/img/bloom-badge.webp",
@@ -237,22 +254,6 @@ export const projects: Project[] = [
     repo: "https://github.com/ViolettaNcl/smart-route-planner",
     accent: "#2fd9ff",
   },
-  {
-    title: "FleetManagement",
-    image: "/img/work-fleet.webp",
-    badge: "/img/fleet-badge.webp",
-    kicker: { en: "V6.3 Enterprise · Full-stack · PWA · ML", ru: "V6.3 Enterprise · Full-stack · PWA · ML", el: "V6.3 Enterprise · Full-stack · PWA · ML" },
-    summary: {
-      en: "Fleet operations across 26 modules: dispatch, route optimization, synthetic maintenance and ETA predictions, digital twin simulation and analytics.",
-      ru: "26 модулей управления автопарком: диспетчеризация, оптимизация маршрутов, ML-прогнозы ТО и ETA на синтетических данных, цифровой двойник и аналитика.",
-      el: "26 ενότητες διαχείρισης στόλου: προγραμματισμός δρομολογίων, βελτιστοποίηση διαδρομών, προβλέψεις συντήρησης και ETA σε συνθετικά δεδομένα, ψηφιακό δίδυμο και αναλύσεις.",
-    },
-    proof: { en: "26 modules · verified public demo", ru: "26 модулей · проверенное публичное демо", el: "26 ενότητες · επαληθευμένο δημόσιο demo" },
-    stack: ["C#", ".NET 10", "Blazor WASM", "ASP.NET Core", "EF Core", "ML.NET"],
-    live: "https://violettancl.github.io/FleetManagement/app/",
-    repo: "https://github.com/ViolettaNcl/FleetManagement",
-    accent: "#a78bfa",
-  },
 ];
 
 export const skills: { key: string; label: L; items: string[]; wide?: boolean }[] = [
@@ -266,10 +267,12 @@ export const skills: { key: string; label: L; items: string[]; wide?: boolean }[
 export const copy = {
   en: {
     name: ["Violetta", "Nicolaou"],
-    roles: ["Full-Stack Developer", "Web apps · Mobile · Bots", "ASP.NET Core · React · Kotlin", "From idea to launch"],
-    status: "Taking new projects · open to roles",
-    location: "Volgograd · Cyprus · UTC+3",
-    summary: "I design and build web apps, mobile apps, APIs and bots for businesses — from the first call to launch and support. Clean code, tests by default, and a product you're proud to show.",
+    role: "Full-Stack .NET Developer",
+    status: "Open to fully remote roles and paid internships",
+    eligibility: "Eligible to work in the EU without sponsorship",
+    viewProjects: "View projects",
+    website: "Visit website",
+    luminol: "Commercial education website · English, French and Arabic",
     nav: { home: "Home", services: "Services", work: "Work", process: "Process", about: "About", playground: "Terminal", contact: "Contact" },
     start: "Start a project",
     download: "Download CV",
@@ -296,16 +299,18 @@ export const copy = {
     langs: [["Russian", "Native", 100], ["Greek", "Native", 100], ["English", "C2", 95], ["French", "A2", 35]] as [string, string, number][],
     contactKicker: "Let's build something",
     contactTitle: "Have a project or a role in mind?",
-    contactText: "Tell me about it — I reply within a day. Remote, hybrid, Volgograd or Cyprus.",
+    contactText: "Tell me about your project or fully remote role.",
     footer: "Designed & built by Violetta Nicolaou · Next.js · Three.js",
     now: "Now",
   },
   ru: {
     name: ["Виолетта", "Николау"],
-    roles: ["Full-Stack разработчик", "Веб · мобильные · боты", "ASP.NET Core · React · Kotlin", "От идеи до запуска"],
-    status: "Беру новые проекты · открыта к вакансиям",
-    location: "Волгоград · Кипр · UTC+3",
-    summary: "Разрабатываю веб-приложения, мобильные приложения, API и ботов для бизнеса — от первого созвона до запуска и поддержки. Чистый код, тесты по умолчанию и продукт, который не стыдно показать.",
+    role: "Full-Stack .NET разработчик",
+    status: "Открыта к удалённой работе и оплачиваемым стажировкам",
+    eligibility: "Право на работу в ЕС без визового спонсорства",
+    viewProjects: "Смотреть проекты",
+    website: "Открыть сайт",
+    luminol: "Коммерческий сайт академии · английский, французский и арабский",
     nav: { home: "Главная", services: "Услуги", work: "Работы", process: "Процесс", about: "Обо мне", playground: "Терминал", contact: "Контакты" },
     start: "Начать проект",
     download: "Скачать CV",
@@ -332,16 +337,18 @@ export const copy = {
     langs: [["Русский", "Родной", 100], ["Греческий", "Родной", 100], ["Английский", "C2", 95], ["Французский", "A2", 35]] as [string, string, number][],
     contactKicker: "Давайте работать вместе",
     contactTitle: "Есть проект или вакансия?",
-    contactText: "Расскажите — отвечу в течение дня. Удалённо, гибрид, Волгоград или Кипр.",
+    contactText: "Расскажите о проекте или о полностью удалённой вакансии.",
     footer: "Дизайн и разработка — Виолетта Николау · Next.js · Three.js",
     now: "Сейчас",
   },
   el: {
     name: ["Βιολέττα", "Νικολάου"],
-    roles: ["Full-Stack Developer", "Web · Mobile · Bots", "ASP.NET Core · React · Kotlin", "Από την ιδέα στο launch"],
-    status: "Δέχομαι νέα έργα · ανοιχτή σε θέσεις",
-    location: "Βόλγκογκραντ · Κύπρος · UTC+3",
-    summary: "Σχεδιάζω και αναπτύσσω web εφαρμογές, mobile εφαρμογές, APIs και bots για επιχειρήσεις — από την πρώτη κλήση μέχρι το launch και την υποστήριξη. Καθαρός κώδικας, tests πάντα.",
+    role: "Full-Stack .NET Developer",
+    status: "Διαθέσιμη για πλήρως εξ αποστάσεως θέσεις και αμειβόμενη πρακτική",
+    eligibility: "Δικαίωμα εργασίας στην ΕΕ χωρίς χορηγία βίζας",
+    viewProjects: "Προβολή έργων",
+    website: "Επίσκεψη στον ιστότοπο",
+    luminol: "Εμπορικός εκπαιδευτικός ιστότοπος · αγγλικά, γαλλικά και αραβικά",
     nav: { home: "Αρχική", services: "Υπηρεσίες", work: "Έργα", process: "Διαδικασία", about: "Σχετικά", playground: "Terminal", contact: "Επαφή" },
     start: "Ξεκινήστε ένα έργο",
     download: "Λήψη CV",
@@ -368,7 +375,7 @@ export const copy = {
     langs: [["Ρωσικά", "Μητρική", 100], ["Ελληνικά", "Μητρική", 100], ["Αγγλικά", "C2", 95], ["Γαλλικά", "A2", 35]] as [string, string, number][],
     contactKicker: "Ας φτιάξουμε κάτι μαζί",
     contactTitle: "Έχετε ένα έργο ή μια θέση;",
-    contactText: "Πείτε μου — απαντώ μέσα σε μία μέρα. Remote, hybrid, Βόλγκογκραντ ή Κύπρος.",
+    contactText: "Πείτε μου για το έργο σας ή για μια πλήρως εξ αποστάσεως θέση.",
     footer: "Σχεδιασμός & ανάπτυξη: Βιολέττα Νικολάου · Next.js · Three.js",
     now: "Τώρα",
   },
